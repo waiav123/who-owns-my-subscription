@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waiav123.github.io/who-owns-my-subscription/sitemap.xml
